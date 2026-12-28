@@ -5,7 +5,7 @@
   location: "Melbourne, Australia",
   email: "dekelpilli@gmail.com",
   phone: "+61 401 995 442",
-  personal-site: "dekelpilli.github.io",
+  personal-site: "dekelpilli.com",
   author-position: center,
   personal-info-position: center,
   paper: "a4"
